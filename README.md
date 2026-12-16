@@ -10,6 +10,17 @@ The application is designed to run locally on a Windows computer. Its Spring Boo
 
 ---
 
+## 📥 Download
+
+Choose the version that best fits your setup (includes built-in H2 offline database—no internet required):
+
+* **Windows Installer (`.exe`):** [Download v1.0.0 Installer](sha256:a61d1c9666caf988a00ba441febbb9e45a49f3e2d25888a0441055b0b30d1181)
+* 
+
+### 💡 How to Run
+* **Installer:** Double-click the `.exe` file and follow the on-screen setup.
+
+
 ## Contents
 
 - [Highlights](#highlights)
